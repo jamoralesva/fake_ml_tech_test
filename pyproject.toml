@@ -22,7 +22,7 @@ dependencies = [
 
 [tool.poetry]
 package-mode = false
-
+packages = [{ include = "src"}]
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
@@ -34,3 +34,6 @@ dev = [
     "matplotlib (>=3.10.8,<4.0.0)",
     "seaborn (>=0.13.2,<0.14.0)"
 ]
+
+[tool.poetry.scripts]
+workflow = "src.main:main"
