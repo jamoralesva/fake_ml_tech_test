@@ -16,7 +16,8 @@ dependencies = [
     "torchvision (>=0.27.0,<0.28.0)",
     "transformers (>=5.8.1,<6.0.0)",
     "pillow (>=12.2.0,<13.0.0)",
-    "openpyxl (>=3.1.5,<4.0.0)"
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "wordcloud (>=1.9.6,<2.0.0)"
 ]
 
 [tool.poetry]
