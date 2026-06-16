@@ -52,4 +52,6 @@ Se hizo una exploración previa en:
 - Descargar llama3.2:3b: `ollama pull llama3.2:3b`
 
 Para la ejecución del wf:
-`poetry run workflow`
+`poetry run python src/main.py`
+
+Es necesario agregar un framework para la ejecución del workflow de forma que permita una fácil depuración, reintentos o ejecución parcial del workflow en caso de fallo de steps.

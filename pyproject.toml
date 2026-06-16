@@ -38,5 +38,3 @@ dev = [
     "seaborn (>=0.13.2,<0.14.0)"
 ]
 
-[tool.poetry.scripts]
-workflow = "src.main:main"
