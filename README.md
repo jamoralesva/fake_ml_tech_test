@@ -15,6 +15,7 @@ Alejandro_Morales_1096035447/
 ├── pyproject.toml
 ├── README.md                   # este documento
 ├── DB_Exam/                    # conjuntos de datos en formato excel
+├── docs/                       # Diagramas del proyecto
 ├── notebooks/                  
 │   ├── eda.ipynb               # eda básico de los conjuntos de datos
 │   ├── seccion_1.ipynb         # solución sección 1
@@ -30,3 +31,24 @@ Versión de Poetry usada: `Poetry (version 2.3.2)`
 
 `poetry env activate`
 `poetry install`
+
+
+## Documentación Solución Sección 3
+
+Aunque hay un requisito explicito de clasificación de claims en "un tiempo muy reducido", primero se validara funcionalmente con un modelo que pueda ejecutar local. He trabajado anteriormente con Ollama, por lo tanto es mi primera elección. 
+
+En el siguiente diagrama se describe a alto nivel la estructura de los steps del workflow para la PoC local.
+
+![Arquitectura Workflow](docs/arquitectura_workflow.png)
+
+Se hizo una exploración previa en:
+- `notebooks/eda.ipynb`
+- `notebooks/seccion3.ipynb`
+
+
+### Requisitos
+
+- [Instalar Ollama](https://ollama.com/download)
+
+Para la ejecución del wf:
+`poetry run workflow`
