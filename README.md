@@ -49,6 +49,7 @@ Se hizo una exploración previa en:
 ### Requisitos
 
 - [Instalar Ollama](https://ollama.com/download)
+- Descargar llama3.2:3b: `ollama pull llama3.2:3b`
 
 Para la ejecución del wf:
 `poetry run workflow`
